@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NetflixClone</title>
+    <link rel="stylesheet" href="./styles/universal.css" />
+    <link rel="stylesheet" href="./styles/navbar.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./styles/hero.css" />
+    <link rel="stylesheet" href="./styles/curve.css" />
+    <link rel="stylesheet" href="./styles/trending.css" />
+    <link rel="stylesheet" href="./styles/reasonToJoin.css" />
+    <link rel="stylesheet" href="./styles/resentAkedQuestion.css" />
+    <link rel="stylesheet" href="./styles/readyToSearch.css" />
+    <link rel="stylesheet" href="./styles/footer.css" />
+  </head>
+  <body>
+    <section class="uppersection">
+      <nav class="navbar">
+        <div class="logo">NETFLIX</div>
+        <div class="navItems">
+          <select name="lang" id="">
+            <option value="English">English</option>
+            <option value="Hindi">हिंदी</option>
+          </select>
+          <button>Sign In</button>
+        </div>
+      </nav>
+      <div class="hero">
+        <div class="innerhero">
+          <h1>Unlimited movies, shows, and more</h1>
+          <p>Starts at ₹149. Cancel at any time.</p>
+          <h3>
+            Ready to watch? Enter your email to create or restart your
+            membership.
+          </h3>
+          <div class="inputGetStarted">
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="email address"
+            />
+            <button>
+              Get Started <i class="fa-solid fa-angle-down fa-rotate-270"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trending">
+      <div class="movies-wrapper">
+        <div class="movies-track">
+          <!-- SET 1 — original items -->
+          <div class="movie"><img src="./download.jpg" alt="Movie 1" /></div>
+          <div class="movie"><img src="./images (2).jpg" alt="Movie 2" /></div>
+          <div class="movie"><img src="./images (3).jpg" alt="Movie 3" /></div>
+          <div class="movie"><img src="./images (4).jpg" alt="Movie 4" /></div>
+          <div class="movie"><img src="./images (5).jpg" alt="Movie 5" /></div>
+          <div class="movie"><img src="./images (3).jpg" alt="Movie 6" /></div>
+          <div class="movie"><img src="./images (4).jpg" alt="Movie 7" /></div>
+          <div class="movie"><img src="./images (5).jpg" alt="Movie 8" /></div>
+
+          <!-- SET 2 — exact copy (seamless loop ke liye zaroori) -->
+          <div class="movie"><img src="./download.jpg" alt="Movie 1" /></div>
+          <div class="movie"><img src="./images (2).jpg" alt="Movie 2" /></div>
+          <div class="movie"><img src="./images (3).jpg" alt="Movie 3" /></div>
+          <div class="movie"><img src="./images (4).jpg" alt="Movie 4" /></div>
+          <div class="movie"><img src="./images (5).jpg" alt="Movie 5" /></div>
+          <div class="movie"><img src="./images (3).jpg" alt="Movie 6" /></div>
+          <div class="movie"><img src="./images (4).jpg" alt="Movie 7" /></div>
+          <div class="movie"><img src="./images (5).jpg" alt="Movie 8" /></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reasonToJoin wrapper">
+      <h3>More reason to join</h3>
+      <div class="features">
+        <div class="singleFeature">
+          <h2>Enjoy on your TV</h2>
+          <p>
+            Watch on smart TVs, PlayStation,Xbox,Chromecast,Apple,TV,Blu-ray
+            players and more.
+          </p>
+          <div><i class="fa-solid fa-display"></i></div>
+        </div>
+        <div class="singleFeature">
+          <h2>Enjoy on your TV</h2>
+          <p>
+            Watch on smart TVs, PlayStation,Xbox,Chromecast,Apple,TV,Blu-ray
+            players and more.
+          </p>
+          <div><i class="fa-solid fa-display"></i></div>
+        </div>
+        <div class="singleFeature">
+          <h2>Enjoy on your TV</h2>
+          <p>
+            Watch on smart TVs, PlayStation,Xbox,Chromecast,Apple,TV,Blu-ray
+            players and more.
+          </p>
+          <div><i class="fa-solid fa-display"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="frequentlyAskedQue wrapper">
+      <h2>Frequently Asked Questions</h2>
+      <div class="questions">
+        <div class="singleQuestion">
+          <p>What is Netflix?</p>
+          <p class="plus">+</p>
+        </div>
+      </div>
+      <div class="questions">
+        <div class="singleQuestion">
+          <p>How much does Netflix cost?</p>
+          <p class="plus">+</p>
+        </div>
+      </div>
+      <div class="questions">
+        <div class="singleQuestion">
+          <p>Where can I watch?</p>
+          <p class="plus">+</p>
+        </div>
+      </div>
+      <div class="questions">
+        <div class="singleQuestion">
+          <p>How do I cancel?</p>
+          <p class="plus">+</p>
+        </div>
+      </div>
+      <div class="questions">
+        <div class="singleQuestion">
+          <p>What can I watch on Netflix?</p>
+          <p class="plus">+</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="readyToWatch wrapper">
+      <p>
+        Ready to watch? Enter your email to create or restart your membership.
+      </p>
+      <div class="inputGetStarted last">
+        <input
+          type="email"
+          name="email"
+          id="email"
+          placeholder="email address"
+        />
+        <button>
+          Get Started <i class="fa-solid fa-angle-down fa-rotate-270"></i>
+        </button>
+      </div>
+    </section>
+
+    <footer class="wrapper">
+      <p>Questions? Call 000-800-919-1743</p>
+      <div class="footerItems">
+        <div>
+          <span>FQA</span>
+          <span>Investor Relations</span>
+          <span>Privacy</span>
+          <span>Speed Test</span>
+        </div>
+        <div>
+          <span>FQA</span>
+          <span>Investor Relations</span>
+          <span>Privacy</span>
+          <span>Speed Test</span>
+        </div>
+        <div>
+          <span>FQA</span>
+          <span>Investor Relations</span>
+          <span>Privacy</span>
+          <span>Speed Test</span>
+        </div>
+        <div>
+          <span>FQA</span>
+          <span>Investor Relations</span>
+          <span>Privacy</span>
+          <span>Speed Test</span>
+        </div>
+      </div>
+      <select name="lang" id="lang">
+        <option value="English">English</option>
+        <option value="Hindi">हिंदी</option>
+      </select>
+
+      <p>Netflix India</p>
+
+      <p id="last">
+        This page is protected by Google reCAPTCHA to ensure you're not a bot.
+      </p>
+    </footer>
+  </body>
+</html>

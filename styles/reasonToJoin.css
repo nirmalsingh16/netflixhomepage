@@ -1,0 +1,41 @@
+.wrapper {
+  background-color: rgb(22, 21, 21);
+  color: white;
+  padding: 30px 100px;
+}
+
+.features {
+  display: flex;
+  width: 100%;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.singleFeature {
+  background: linear-gradient(to bottom, rgb(23, 23, 64), rgb(3, 2, 35));
+  width: 30%;
+  height: fit-content;
+  padding: 20px 15px;
+  line-height: 30px;
+  border-radius: 15px;
+}
+
+.singleFeature div {
+  display: flex;
+  justify-content: right;
+}
+.singleFeature div i {
+  font-size: 40px;
+  padding: 10px;
+}
+
+@media (max-width: 1300px) {
+  .features {
+    flex-direction: column;
+  }
+  .singleFeature {
+    width: 100%;
+    margin-bottom: 12px;
+  }
+}

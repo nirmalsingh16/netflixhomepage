@@ -1,0 +1,41 @@
+.trending {
+  color: rgb(56, 55, 55);
+}
+
+.movies-track {
+  display: flex;
+  gap: 10px;
+  width: max-content; /* items ki total width ke barabar */
+  animation: scroll-loop 18s linear infinite;
+}
+
+.movies-wrapper {
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+
+.movies-wrapper:hover .movies-track {
+  animation-play-state: paused;
+}
+
+@keyframes scroll-loop {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.movie {
+  margin-top: 5px;
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  overflow: hidden;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  cursor: pointer;
+}

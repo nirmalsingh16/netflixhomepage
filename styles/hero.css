@@ -1,0 +1,78 @@
+.hero {
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+
+.innerhero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 100px;
+  text-align: center;
+  width: 100%;
+}
+
+.innerhero h1 {
+  font-size: 50px;
+}
+
+input {
+  background-color: transparent;
+  border: none; /* optional */
+  outline: none; /* focus border remove */
+  color: white;
+  border: 1px solid gray;
+}
+
+.inputGetStarted {
+  color: white;
+  width: 100%;
+  padding: 15px 0px;
+}
+
+.inputGetStarted input {
+  padding: 15px 20px;
+  width: 60%;
+  font-size: 16px;
+}
+
+.inputGetStarted input::placeholder {
+  color: rgb(215, 209, 209);
+}
+
+.inputGetStarted button {
+  padding: 15px 20px;
+  color: white;
+  -webkit-tap-highlight-color: 40%;
+  background-color: red;
+  border: none;
+  font-weight: bold;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+@media (max-width: 900px) {
+  .innerhero {
+    padding: 10px;
+    line-height: 30px;
+  }
+
+  .innerhero h1 {
+    font-size: 20px;
+  }
+
+  .inputGetStarted {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .inputGetStarted input {
+    padding: 10px;
+  }
+  .inputGetStarted button {
+    padding: 10px;
+  }
+}

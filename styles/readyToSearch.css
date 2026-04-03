@@ -1,0 +1,8 @@
+.readyToWatch p {
+  text-align: center;
+}
+
+.readyToWatch .last {
+  display: flex;
+  justify-content: center;
+}
