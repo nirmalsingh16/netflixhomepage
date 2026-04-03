@@ -36,6 +36,10 @@
   }
   .singleFeature {
     width: 100%;
+    flex-wrap: wrap;
     margin-bottom: 12px;
+  }
+  .singleFeature p {
+    overflow: hidden;
   }
 }
