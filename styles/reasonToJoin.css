@@ -38,6 +38,7 @@
     width: 100%;
     flex-wrap: wrap;
     margin-bottom: 12px;
+    overflow: hidden;
   }
   .singleFeature p {
     overflow: hidden;
